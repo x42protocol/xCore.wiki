@@ -1,6 +1,6 @@
 Our xCore software wallet offers a large variety of tools for any user, in this guide we will go in detail about each function.
 
-1. On your dashboard you will be greeted with several options.
+1. On your dashboard you will be greeted with several options, send, receive, cold staking, xServer setup, these options vary wildly and will be explained in depth in this guide,
 
 a. If you click on 'Client' you will get options to go back to the dashboard from other pages, to lock your account and to quit the client.
 
