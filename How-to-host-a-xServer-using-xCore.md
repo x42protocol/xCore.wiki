@@ -1,4 +1,4 @@
-With both [xCore] and [xServers](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides) installed and with their respective wallets created you can move to the next step, which is the creation of a new xServer.
+With both [xCore](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and [xServer](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides) installed, configured and with their respective wallets created you can move to the next step, which is the creation of a new xServer.
 
 a. Open your xCore client. Most of the configuration is actually going to be done on xCore, so you will need to pay close attention to the process.
 
