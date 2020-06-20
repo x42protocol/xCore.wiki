@@ -9,7 +9,7 @@
   * [Scalability](https://github.com/x42protocol/xCore/wiki/Scalability)
 
 * [_**xCore Setup**_](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore)
-  * xCore Functions
+  * [xCore Functions](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide)
   * Cold Staking
   * [How to host a xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
   * Browsing DApps via Decentralized Application Store
