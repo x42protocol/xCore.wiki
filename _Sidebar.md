@@ -11,10 +11,9 @@
 * [_**xCore**_](Home)
   * xCore Functions
   * Cold Staking
-  * Setting up an xServer via xCore
+  * [How to host a xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
   * Browsing DApps via Decentralized Application Store
   * Installing DApps
   * Launching DApps
 
 * [_**xServer**_](https://github.com/x42protocol/xServer/wiki)
-  * [How to host a xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
