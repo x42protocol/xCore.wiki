@@ -62,6 +62,8 @@ c. By clicking 'Settings' you will be able to change your type of staking wallet
 
 For 'Addresses' you will be offered a 'Classic' and 'Segwit' ([segregated witness](https://en.wikipedia.org/wiki/SegWit)) options.
 
+Here you will also be able to choose the 'Look and feel' of your xCore software wallet, these are visual themes.
+
 ![xc14](https://user-images.githubusercontent.com/59352730/85211496-508d8a00-b320-11ea-838d-3b9cb9ee17ec.png)
 
 d. If you click on 'Sign & Verify' you will have an option to create and verify unique signatures for any, those can be used to prove that an user owns a particular wallet. Extremely useful option that should not be underused.
