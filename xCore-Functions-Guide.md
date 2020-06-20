@@ -46,7 +46,7 @@ k. By clicking it you will be able to save a 'Label' for the address name and th
 
 ![xc11](https://user-images.githubusercontent.com/59352730/85211315-48344f80-b31e-11ea-853a-b7b26f4055e4.png)
 
-2. You can find the 'Cold Staking' delegation and withdraw guide [here]().
+2. You can find the 'Cold Staking' delegation and withdraw guide [here](https://github.com/x42protocol/xCore/wiki/Cold-Staking-Setup-Guide).
 
 3. Advanced options.
 
