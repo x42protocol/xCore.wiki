@@ -60,7 +60,7 @@ b. Here you will find several options, the first one, 'About', gives you informa
 
 c. By clicking 'Settings' you will be able to change your type of staking wallet. 'Cold (Default)' is the most secure option, your funds will be kept offline and not connected to the internet. We advise against using the 'Hot' option unless funds are being moved off the wallet often.
 
-For 'Addresses' you will be offered a 'Classic' and 'Segwit' [(segregated witness)](https://en.wikipedia.org/wiki/SegWit) options.
+For 'Addresses' you will be offered a 'Classic' and 'Segwit' ([segregated witness](https://en.wikipedia.org/wiki/SegWit)) options.
 
 ![xc14](https://user-images.githubusercontent.com/59352730/85211496-508d8a00-b320-11ea-838d-3b9cb9ee17ec.png)
 
