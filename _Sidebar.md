@@ -17,3 +17,4 @@
   * Launching DApps
 
 * [_**xServer**_](https://github.com/x42protocol/xServer/wiki)
+  * [How to host a xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
