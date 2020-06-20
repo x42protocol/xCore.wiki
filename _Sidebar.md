@@ -8,7 +8,7 @@
   * [What are xCores and xServers?](https://github.com/x42protocol/xCore/wiki/What-are-xCores-and-xServers-software-wallets%3F)
   * [Scalability](https://github.com/x42protocol/xCore/wiki/Scalability)
 
-* [_**xCore**_](Home)
+* [_**xCore Setup**_](Home)
   * xCore Functions
   * Cold Staking
   * [How to host a xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
