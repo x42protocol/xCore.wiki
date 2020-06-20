@@ -8,6 +8,12 @@
   * [What are xCores and xServers?](https://github.com/x42protocol/xCore/wiki/What-are-xCores-and-xServers-software-wallets%3F)
   * [Scalability](https://github.com/x42protocol/xCore/wiki/Scalability)
 
-* Launching Decentralized Apps
+* [_**xCore**_](Home)
+  * xCore Functions
+  * Cold Staking
+  * Setting up an xServer via xCore
+  * Browsing DApps via Decentralized Application Store
+  * Installing DApps
+  * Launching DApps
 
 * [_**xServer**_](https://github.com/x42protocol/xServer/wiki)
