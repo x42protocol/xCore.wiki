@@ -1,0 +1,26 @@
+This is the complete guide on how to setup your cold staking delegated balance to another [xCore](https://github.com/x42protocol/xCore/wiki) or [xServer](https://github.com/x42protocol/xServer/wiki) software wallet.
+All delegated balance will be kept securely in a cold staking wallet, your funds will never touch the internet and you will still receive staking rewards if you setup this properly.
+
+In case you haven't setup your xCore yet you can find the guide [here](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and you can find the xServer Setup Guide [here](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides).
+
+You can find out about other xCore funcions [here](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide).
+
+1. Open your xCore software wallet.
+
+a. On your dashboard click on your wallet name and click on 'Cold Staking'.
+
+![cs1](https://user-images.githubusercontent.com/59352730/85211936-4077a980-b324-11ea-86d0-d25b35ce691a.png)
+
+b. By clicking 'Delegate' you will be able to send your funds to a secure cold staking wallet hosted by another xCore or xServer, that wallet is extremely secure and this function should be used for your entire balance if you plan to stake and not move funds around often.
+
+![cs2](https://user-images.githubusercontent.com/59352730/85212072-7ff2c580-b325-11ea-89bd-713e53f00393.png)
+
+c. To send funds all you have to do is fill in the information required, 'Amount' for how many x42 coins you would like to delegate to the cold staking wallet, 'Delegated wallet address' for the address, and your 'Wallet password' to unlock the balance, after that just click 'Start delegation'.
+
+![cs3](https://user-images.githubusercontent.com/59352730/85212053-533eae00-b325-11ea-8868-51bf06ffd48c.png)
+
+d. By clicking 'Withdraw' you will have the option to receive your delegated funds back to an xCore wallet of your choice, to do this all you have to do is to choose the 'Amount' you want to retrieve, the 'Destination address' for the wallet that should receive the balance and your 'Wallet Password' to unlock the balance, click 'Withdraw' after filling all fields.
+
+![cs4](https://user-images.githubusercontent.com/59352730/85212099-d2cc7d00-b325-11ea-90c8-68588f9b30a1.png)
+
+Now you know how to delegate and withdraw funds to and from cold staking wallets.
