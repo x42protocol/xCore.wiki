@@ -24,4 +24,4 @@ g. Check if ‘Run xCore’ is selected and click ‘Finish’.
 
 ![xs5](https://user-images.githubusercontent.com/59352730/85210404-ecfe5f00-b315-11ea-90c7-9b686bbbe77f.png)
 
-Your xCore will now launch and the installation is complete. You can now enjoy all functions of xCore, including but not limited to: [Cold Staking](https://github.com/x42protocol/xCore/wiki/Cold-Staking-Setup-Guide), xServer setup and the DApp store.
+Your xCore will now launch and the installation is complete. You can now enjoy all functions of xCore, including but not limited to: [Cold Staking](https://github.com/x42protocol/xCore/wiki/Cold-Staking-Setup-Guide), [xServer Setup](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides) and the DApp store.
