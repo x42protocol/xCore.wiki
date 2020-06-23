@@ -12,4 +12,4 @@ xCore is an end user client that allows anyone to send and receive x42 transacti
 
 You can find all setup guides here in this wiki via the menu on your right.
 
-The x42 Protocol Core development team can be easily contacted via our [Twitter](https://twitter.com/x42protocol) and [Discord](https://discord.gg/tdN4ue6).
+The x42 Protocol Core development team can be easily contacted via our [Discord](https://discord.gg/tdN4ue6).
