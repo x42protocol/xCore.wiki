@@ -11,3 +11,4 @@ x42 is a decentralized proof of stake cryptocurrency with maximum supply of fort
 xCore is an end user client that allows anyone to send and receive x42 transactions, delegate cold staking balances and it also allows for the installation and launching of decentralized applications (DApps) via the DApps store included in xCore.
 
 You can find all setup guides here in this wiki via the menu on your right.
+The x42 Protocol Core development team can be easily contacted via our [Twitter](https://twitter.com/x42protocol) and [Discord](https://discord.gg/tdN4ue6).
