@@ -2,7 +2,7 @@
 
 ![xc1](https://user-images.githubusercontent.com/41244965/85176818-f1544a80-b237-11ea-9160-a57163cc206e.png)
 
-Welcome to x42 Protocol's xCore wiki page.
+Welcome to [x42 Protocol](https://www.x42.tech/)'s xCore wiki page.
 
 This page is dedicated to introducing, explaining the function, features and implementation of xCore in the x42 Protocol network. This wiki is ever evolving and all users are invited to take part in making it better, you can do so by adding a new issue under the 'Wiki Updates' label [here](https://github.com/x42protocol/xServer/issues).
 
