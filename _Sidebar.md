@@ -16,4 +16,13 @@
   * Installing DApps
   * Launching DApps
 
+* _**Frequently Asked Questions**_
+  * [Where can I download the latest software wallets?](https://github.com/x42protocol/xCore/wiki/x42-software-wallets)
+  * [How can I get free x42?](https://github.com/x42protocol/xCore/wiki/x42-Discord)
+  * [Where can I purchase x42?](https://github.com/x42protocol/xCore/wiki/Where-can-I-purchase-x42%3F)
+  * [How can I start staking my coins?](https://github.com/x42protocol/xCore/wiki/How-can-I-start-staking-my-coins%3F)
+  * [How does Proof of Stake works?](https://github.com/x42protocol/xCore/wiki/How-does-Proof-of-Stake-works%3F)
+  * [It is past my estimated reward time, why haven't I received a reward?](https://github.com/x42protocol/xCore/wiki/It-is-past-my-estimated-reward-time,-why-haven't-I-received-a-reward%3F)
+  * [Why is the staking weight less than the confirmed balance in my wallet?](https://github.com/x42protocol/xCore/wiki/Why-is-the-staking-weight-less-than-the-confirmed-balance-in-my-wallet%3F)
+
 * [_**xServer**_](https://github.com/x42protocol/xServer/wiki)
