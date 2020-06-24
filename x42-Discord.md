@@ -1,0 +1,1 @@
+We have several promotions, giveaways, airdrops and faucets linked on our [Discord](https://discord.gg/bAU8vq8), here you can get some free x42 and talk to the developers and moderators in real time.
