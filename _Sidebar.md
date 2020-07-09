@@ -1,6 +1,7 @@
 * [_**x42 Protocol**_](Home)
   * [Key Features](https://github.com/x42protocol/xCore/wiki/x42-Protocol-%E2%80%90-Key-Features)
   * [Zero Fees for Transactions](https://github.com/x42protocol/xCore/wiki/Zero-Fees-for-Transactions)
+  * [Price Locks](https://github.com/x42protocol/xCore/wiki/Price-Locks)
   * [Transactions per Second](https://github.com/x42protocol/xCore/wiki/Transactions-per-Second)
   * [Control over Publishing](https://github.com/x42protocol/xCore/wiki/Control-over-Publishing)
   * [T2 Reputation System](https://github.com/x42protocol/xCore/wiki/T2-Reputation-System)
