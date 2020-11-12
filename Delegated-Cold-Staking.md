@@ -1,1 +1,1 @@
-This is a guide on how to delegate a cold staking balance to an xServer using xCore.
+This is a guide on how to delegate a (cold staking)[https://github.com/x42protocol/xCore/wiki/Cold-Staking-Setup-Guide] balance using xCore.
