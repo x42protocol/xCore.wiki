@@ -61,7 +61,8 @@ b. Here you will find several options, the first one, 'About', gives you informa
 c. By clicking 'Settings' you will be able to change your type of staking wallet. 
 
 'Cold (Default)' is the most secure option, your funds will be kept offline and not connected to the internet. 
-The 'Hot' option will allow users to delegate balance to a hot xCore wallet that is kept online, this allows the user to cold stake his balance in a secure manner using a delegated remote wallet. You can find a guide on how to do this [here](https://github.com/x42protocol/xCore/wiki/Delegated-Cold-Staking).
+The 'Hot' option will allow users to delegate balance to a hot xCore wallet that is kept online, this allows the user to cold stake his balance in a secure manner using a delegated remote wallet. 
+You can find a guide on how to do this [_**here**_](https://github.com/x42protocol/xCore/wiki/Delegated-Cold-Staking).
 
 For 'Addresses' you will be offered a 'Classic' and 'Segwit' ([segregated witness](https://en.wikipedia.org/wiki/SegWit)) options.
 
