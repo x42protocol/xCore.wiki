@@ -11,7 +11,8 @@ a. On your dashboard click on your wallet name and click on 'Cold Staking'.
 
 ![cs1](https://user-images.githubusercontent.com/59352730/85211936-4077a980-b324-11ea-86d0-d25b35ce691a.png)
 
-b. By clicking 'Delegate' you will be able to send your funds to a secure remote cold staking wallet hosted by another xCore, that wallet is extremely secure and this function should be used for your entire balance if you plan to stake and not move funds around often, this will generate passive income in the form of newly minted x42 coins until our maximum cap of 42 million coins is reached.
+b. By clicking 'Delegate' you will be able to send your funds to a secure remote cold staking wallet hosted by another xCore, this remote wallet is extremely secure and this function should be used for your entire balance if you plan to stake and not move funds around often, this will generate passive income in the form of newly minted x42 coins until our maximum cap of 42 million coins is reached.
+_The user or entity hosting this remote delegation service has no access to any of its users funds_, the delegated funds never actually leave the users wallet and the delegated right to stake your coins can be withdrawn at any time.
 
 ![cs2](https://user-images.githubusercontent.com/59352730/85212072-7ff2c580-b325-11ea-89bd-713e53f00393.png)
 
