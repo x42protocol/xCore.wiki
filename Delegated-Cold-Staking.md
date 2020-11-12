@@ -1,0 +1,1 @@
+This is a guide on how to delegate a cold staking balance to an xServer using xCore.
