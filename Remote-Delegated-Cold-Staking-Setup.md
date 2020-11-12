@@ -1,4 +1,4 @@
-This is the complete guide on how to setup your cold staking delegated balance to another [xCore](https://github.com/x42protocol/xCore/wiki) or [xServer](https://github.com/x42protocol/xServer/wiki) software wallet.
+This is the complete user guide on how to setup your cold staking delegated balance to another remote [xCore](https://github.com/x42protocol/xCore/wiki) software wallet.
 All delegated balance will be kept securely in a cold staking wallet, your funds will never touch the internet and you will still receive staking rewards if you setup this properly.
 
 In case you haven't setup your xCore yet you can find the guide [here](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and you can find the xServer Setup Guide [here](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides).
