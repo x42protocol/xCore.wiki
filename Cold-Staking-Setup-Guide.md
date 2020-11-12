@@ -5,7 +5,7 @@ In case you haven't setup your xCore yet you can find the guide [here](https://g
 
 You can find out about other xCore funcions [here](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide).
 
-1. Open your xCore software wallet.
+1. Open your xCore software wallet and unlock the wallet you want to use by entering your password..
 
 a. On your dashboard click on your wallet name and click on 'Cold Staking'.
 
