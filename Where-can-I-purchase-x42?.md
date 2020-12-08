@@ -1,4 +1,4 @@
-x42 is currently being traded in three exchanges.
+x42 is currently being traded in four main exchanges. There are other exchanges that support x42, but we currently only active support the following:
 
 [STEX (Stocks.Exchange)](https://app.stex.com/en/trade/pair/BTC/X42/1D) is a [KYC](https://medium.com/@woodforklaw/what-is-kyc-b8fc42ea4df#:~:text=KYC%20stands%20for%20%E2%80%9CKnow%20Your,must%20comply%20with%20KYC%20requirements.) compliant exchange based in Europe. We advise you use the 'Fractal' method of verification for minimal human input.
 
