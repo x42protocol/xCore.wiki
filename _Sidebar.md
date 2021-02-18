@@ -18,6 +18,7 @@
   * Launching DApps
 
 * _**Frequently Asked Questions**_
+  * [Troubleshooting & Known Issues](https://github.com/x42protocol/xCore/wiki/Troubleshooting-&-Known-Issues)
   * [Where can I download the latest software wallets?](https://github.com/x42protocol/xCore/wiki/x42-software-wallets)
   * [How can I get free x42?](https://github.com/x42protocol/xCore/wiki/x42-Discord)
   * [Where can I purchase x42?](https://github.com/x42protocol/xCore/wiki/Where-can-I-purchase-x42%3F)
