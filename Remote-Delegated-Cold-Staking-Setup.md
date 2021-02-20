@@ -3,6 +3,8 @@ All delegated balance will be kept securely in a cold staking wallet, your funds
 
 _**Warning: We do not advise you use the same xCore wallet for both xServer cold staking balance delegation and xCore balance delegation, some errors may occur.**_
 
+_**Warning: Under no circunstance do a regular transaction to a cold staking wallet, your funds will be lost, these wallets only accept delegation, an option that can be found under 'Cold Staking' on xCore.**_
+
 In case you haven't setup your xCore yet you can find the guide [here](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and you can find the xServer Setup Guide [here](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides).
 
 You can find out about other xCore funcions [here](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide).
