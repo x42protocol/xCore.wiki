@@ -1,5 +1,7 @@
 In this guide you will find the information you need to install xCore.
 
+_**Warning: Do not run both xCore and xServer clients on the same computer.**_
+
 a. Download the latest xCore version [here](https://github.com/x42protocol/xCore/releases/latest).
 
 b. Download the appropriate version for your Operational System.
