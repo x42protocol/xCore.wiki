@@ -7,7 +7,7 @@ _**Warning: Under no circunstance do a regular transaction to a cold staking wal
 
 In case you haven't setup your xCore yet you can find the guide [here](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and you can find the xServer Setup Guide [here](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides).
 
-You can find out about other xCore funcions [here](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide).
+You can find out about other xCore functions [here](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide).
 
 1. Open your xCore software wallet and unlock the wallet you want to use by entering your password.
 
