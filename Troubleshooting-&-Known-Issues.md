@@ -23,10 +23,16 @@ If that didn't work:
 
 If the wallet is still not working properly:
 
+
 05. [WIN/TUX] Reboot your PC/VPS.
 
 
-b. If all else fails:
+b. xCore fails to register an xServer:
+01. Withdraw your delegated funds from the 'Cold Staking' interface in your wallet.
+02. Register it again.
+
+
+c. If all else fails:
 
 01. [WIN/TUX] Reboot your PC/VPS.
 02. [WIN/TUX] Make sure all x42 and blockcore related processes are not running.
