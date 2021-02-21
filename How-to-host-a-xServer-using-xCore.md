@@ -47,7 +47,7 @@ l. At the end of the process you will be prompted with this window on xCore. Cli
 
 m. [OPTIONAL] If your installation failed for any reason you probably entered some incorrect information on your xServer setup windows on xCore, go over the fields one by one and check what was typed there.
 
-n. On your xServer machine you will see this box. Enter your password and click ‘Start xServer’.
+n. On your xServer machine you will see this box, wait one minute before unlocking the xServer and click then ‘Start xServer’.
 
 ![setupsx10](https://user-images.githubusercontent.com/59352730/85188661-d78a2600-b27e-11ea-98e3-037e7de1e42f.png)
 
