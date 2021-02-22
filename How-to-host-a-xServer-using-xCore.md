@@ -41,7 +41,7 @@ k. Before and during this period you will see this on your xServer client.
 
 ![setupsx8](https://user-images.githubusercontent.com/59352730/85188626-92fe8a80-b27e-11ea-9134-cb460189be2e.png)
 
-l. At the end of the process you will be prompted with this window on xCore. Click 'Close'.
+l. At the end of the process you will be prompted with this window on xCore. Click 'Close'. At this point you can close your xCore client if you want, only the xServer client needs to stay online and unlocked for your funds to be added to the network and actively stake.
 
 ![setupsx9](https://user-images.githubusercontent.com/59352730/85188651-b6c1d080-b27e-11ea-831e-eaa66bdb33a8.png)
 
