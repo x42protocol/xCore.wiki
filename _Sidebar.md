@@ -12,7 +12,7 @@
 * [_**xCore Setup**_](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore)
   * [xCore Functions](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide)
   * [Cold Staking Balance Delegation](https://github.com/x42protocol/xCore/wiki/Remote-Delegated-Cold-Staking-Setup)
-  * [How to host a xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
+  * [How to host an xServer using xCore](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
   * Browsing DApps via Decentralized Application Store
   * Installing DApps
   * Launching DApps
