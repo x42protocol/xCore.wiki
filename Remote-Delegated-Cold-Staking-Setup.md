@@ -11,7 +11,7 @@ You can find out about other xCore functions [here](https://github.com/x42protoc
 
 1. Open your xCore software wallet and unlock the wallet you want to use by entering your password.
 
-a. On your dashboard click on your wallet name and click on 'Cold Staking'. _**The xCore client receiving the funds should be on 'Delegated' mode, under advanced option**_.
+a. On your dashboard click on your wallet name and click on 'Cold Staking'. _**The xCore client receiving the funds should be on 'Delegated' mode, under advanced options**_.
 
 ![cs1](https://user-images.githubusercontent.com/59352730/85211936-4077a980-b324-11ea-86d0-d25b35ce691a.png)
 
