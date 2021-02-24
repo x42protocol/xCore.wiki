@@ -32,7 +32,13 @@ b. xCore fails to register an xServer:
 02. Register it again.
 
 
-c. If all else fails:
+c. xCore shows zero balance for an old wallet:
+01. Hover over your syncronization icon on your xCore wallet.
+02. If it is anywhere below the current block height of the network wait for it to fully sync. 
+(Block height can be checked here: http://explorer.x42.tech/ and here http://localhost:42220/logs)
+
+
+d. If all else fails:
 
 01. [WIN/TUX] Reboot your PC/VPS.
 02. [WIN/TUX] Make sure all x42 and blockcore related processes are not running.
