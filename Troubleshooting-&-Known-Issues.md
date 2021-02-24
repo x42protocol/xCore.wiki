@@ -36,7 +36,7 @@ c. xCore shows zero balance for an old wallet:
 01. Hover over your syncronization icon on your xCore wallet.
 02. If it is anywhere below the current block height of the network wait for it to fully sync. 
 
-(Block height can be checked here: http://explorer.x42.tech/ and here http://localhost:42220/logs)
+(Block height can be checked on our [explorer](http://explorer.x42.tech/) and on your local [logs](http://localhost:42220/logs))
 
 
 d. If all else fails:
