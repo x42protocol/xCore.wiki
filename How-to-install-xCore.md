@@ -1,5 +1,7 @@
 In this guide you will find the information you need to install xCore.
 
+_**Warning: Do not run both xCore and the old .19 client on the same computer at the same time, you will get errors. Also make sure your x42Node doesn't stick on your processes when changing from one client to another.**_
+
 _**Warning: Do not run both xCore and xServer clients on the same computer.**_
 
 a. Download the latest xCore version [here](https://github.com/x42protocol/xCore/releases/latest).
