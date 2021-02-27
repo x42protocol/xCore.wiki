@@ -26,7 +26,7 @@ g. xServer will now return a Server ID (SID), click ‘Copy’ and paste it to a
 
 ![setupxs5](https://user-images.githubusercontent.com/59352730/85188564-ff2cbe80-b27d-11ea-91d9-48cf1692fe01.png)
 
-h. Return to your xCore machine and paste the copied information on the ‘SID’ field. Enter your public xServer static IP (or DNS', they can also be used here if you want to implement a no-ip like service on your server) on the ‘Network Address’ field and enter your xCore password on the ‘Wallet Password’ field. Select the tier of xServer you want to host by clicking the tiers.
+h. Return to your xCore machine and paste the copied information on the ‘SID’ field. Enter your public xServer static IP (or DNS, they can also be used here if you want to implement a no-ip like service on your server) on the ‘Network Address’ field and enter your xCore password on the ‘Wallet Password’ field. Select the tier of xServer you want to host by clicking the tiers.
 
 ![setupxs6](https://user-images.githubusercontent.com/59352730/85188591-503cb280-b27e-11ea-8644-6f343052ddd1.png)
 
