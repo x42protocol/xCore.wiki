@@ -39,7 +39,14 @@ c. xCore shows zero balance for an old wallet:
 (Block height can be checked on our [explorer](http://explorer.x42.tech/) and on your local [logs](http://localhost:42220/logs))
 
 
-d. If all else fails:
+d. xCore gets stuck on loading and never opens:
+01. Close xCore
+02. Navigate to /Blockcore/x42/x42Main/ and cut all your wallets files from there into another safe folder.
+03. Reopen xCore, after it is fully syncronized you can paste your wallet files back on the correct folder.
+04. (Optional) If xCore is still stuck on loading delete every file in that folder, that will trigger a blockchain resync.
+
+
+e. If all else fails:
 
 01. [WIN/TUX] Reboot your PC/VPS.
 02. [WIN/TUX] Make sure all x42 and blockcore related processes are not running.
