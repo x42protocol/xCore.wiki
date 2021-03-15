@@ -32,4 +32,4 @@ Your xCore will now launch and the installation is complete. You can now enjoy a
 
 Observation: Syncing your wallet without creating, restoring or copying a wallet is much faster than the alternative.
 
-If you have found any issues not listed on our [Troubleshooting Guides](https://github.com/x42protocol/xCore/wiki/Troubleshooting-&-Known-Issues) head to our [discord support channel for xCore](https://discord.gg/jZFR9Ce).
+If you have found any issues not listed on our [Troubleshooting Guides](https://github.com/x42protocol/xCore/wiki/Troubleshooting-&-Known-Issues) head to our [Discord Support Channel for xCore](https://discord.gg/jZFR9Ce).
