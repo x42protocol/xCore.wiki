@@ -1,5 +1,7 @@
 Our xCore software wallet offers a large variety of tools for any user, in this guide we will go in detail about each function.
 
+_**Warning: Do not install and/or run both xCore and xServer clients on the same computer.**_
+
 Note: On this guide we've used testnet screenshots, your wallet will show addresses starting with an X for non-segwit transactions and x42 for segwit enabled transactions.
 
 1. On your dashboard you will be greeted with several options, send, receive, cold staking, xServer setup, these options vary wildly and will be explained in depth in this guide.
