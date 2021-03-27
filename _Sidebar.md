@@ -8,6 +8,7 @@
   * [Architecture and Development](https://github.com/x42protocol/xCore/wiki/Architecture-and-Development)
   * [What are xCores and xServers?](https://github.com/x42protocol/xCore/wiki/What-are-xCores-and-xServers-software-wallets%3F)
   * [Scalability](https://github.com/x42protocol/xCore/wiki/Scalability)
+  * [x42 and ERC20 (wx42)](https://github.com/x42protocol/xCore/wiki/x42-and-ERC20-(wx42))
 
 * [_**xCore Setup**_](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore)
   * [xCore Functions](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide)
