@@ -28,4 +28,10 @@ d. By clicking 'Withdraw' you will have the option to receive your delegated fun
 
 ![cs4](https://user-images.githubusercontent.com/59352730/85212099-d2cc7d00-b325-11ea-90c8-68588f9b30a1.png)
 
+e. Click this [link](http://localhost:42220/Stake).
+
+f. Select the wallet you want to cold stake with.
+
+g. Enter your password and click 'Unlock Wallet'.
+
 Now you know how to delegate and withdraw funds to and from cold staking wallets.
