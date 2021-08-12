@@ -16,7 +16,7 @@ a. The wallet is not properly syncing, stops the syncing process or doesn't have
 
 If that didn't work:
 
-02. [WIN] (Optional but highly recommended) Make sure your PCs clock is properly synced, we highly advise users to install this software: https://www.timesynctool.com/
+02. [WIN] (Optional but highly recommended) Make sure your PCs clock is properly synced, we highly advise users to install this [software](https://www.timesynctool.com/): https://www.timesynctool.com/
 03. [WIN/TUX] Close your xCore software, make sure all x42 and blockcore related processes are not running. Navigate to /Blockcore/x42/x42Main.
 04. [WIN/TUX] Navigate to /Blockcore/x42/x42Main/ and delete the txdb folder.
 05. [WIN/TUX] (For connection issues) Delete peers.json.
