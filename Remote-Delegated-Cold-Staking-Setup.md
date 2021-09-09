@@ -26,6 +26,8 @@ c. To send funds all you have to do is fill in the information required, 'Amount
 
 ![cs3](https://user-images.githubusercontent.com/59352730/85212053-533eae00-b325-11ea-8868-51bf06ffd48c.png)
 
+_**Warning: If you are getting errors while trying to delegate large balances do it in steps, 20 to 50k x42 is the ideal range per delegation.**_
+
 d. By clicking 'Withdraw' you will have the option to receive your delegated funds back to an xCore wallet of your choice, to do this all you have to do is to choose the 'Amount' you want to retrieve, the 'Destination address' for the wallet that should receive the balance and your 'Wallet Password' to unlock the balance, click 'Withdraw' after filling all fields.
 
 ![cs4](https://user-images.githubusercontent.com/59352730/85212099-d2cc7d00-b325-11ea-90c8-68588f9b30a1.png)
