@@ -5,6 +5,8 @@ _**Warning: We do not advise you use the same xCore wallet for both xServer cold
 
 _**Warning: Under no circunstance do a regular transaction to a cold staking wallet, your funds will be lost, these wallets only accept delegation, an option that can be found under 'Cold Staking' on xCore.**_
 
+_**Warning: Under no circunstance use the same wallet to hot and delegated staking at the same time. You will get errors.**_
+
 In case you haven't setup your xCore yet you can find the guide [here](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and you can find the xServer Setup Guide [here](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides).
 
 You can find out about other xCore functions [here](https://github.com/x42protocol/xCore/wiki/xCore-Functions-Guide).
