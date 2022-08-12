@@ -14,4 +14,4 @@ You can find all setup guides here in this wiki via the menu on your right.
 
 _**Warning: Do not install and/or run both xCore and xServer clients on the same computer.**_
 
-The x42 Protocol Core development team can be easily contacted via our [Discord](https://discord.gg/tdN4ue6).
+The x42 Protocol Core development team can be easily contacted via our [Discord](https://discord.com/invite/DuakaG3Xx5).
