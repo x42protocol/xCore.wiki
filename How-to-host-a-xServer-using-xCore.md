@@ -37,9 +37,9 @@ If your profile name is 'Anna' your address for the setup will be https://xserve
 
 The network protocol should also be set to 'https'.
 
-[LINUX] The default port for the live blockchain is 443.
+[LINUX] The default port for the live blockchain is 443. This is the preferred method of hosting xServers.
 
-[WINDOWS] The default port for the live blockchain is 4242, for the testnet you want to use port 4243 on the network port field.
+[WINDOWS] The default port for the live blockchain is 4242.
 
 ![setupxs6](https://user-images.githubusercontent.com/59352730/85188591-503cb280-b27e-11ea-8644-6f343052ddd1.png)
 
