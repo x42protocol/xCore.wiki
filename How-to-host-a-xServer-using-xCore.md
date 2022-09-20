@@ -29,14 +29,18 @@ g. xServer will now return a Server ID (SID), click ‘Copy’ and paste it to a
 ![setupxs5](https://user-images.githubusercontent.com/59352730/85188564-ff2cbe80-b27d-11ea-91d9-48cf1692fe01.png)
 
 h. Return to your xCore machine and paste the copied information on the ‘SID’ field. Enter your public xServer static DNS (or IP which is not recommended) on the ‘Network Address’ field and enter your xCore password on the ‘Wallet Password’ field. Select the tier of xServer you want to host by clicking the tiers.
+
 The static xServer DNS is determined by the profile you create on your xCore client, for example:
 If your profile name is 'Anna' your address for the setup will be https://xserverui-anna.xserver.network.
+
 The network protocol should also be set to 'https'.
 
 ![setupxs6](https://user-images.githubusercontent.com/59352730/85188591-503cb280-b27e-11ea-8644-6f343052ddd1.png)
 
 i. Click ‘Register’, the funds will be taken out of your xCore balance and moved into a cold wallet that only xServer has access to.
+
 [LINUX] The default port for the live blockchain is 443.
+
 [WINDOWS] The default port for the live blockchain is 4242, for the testnet you want to use port 4243 on the network port field.
 
 j. The registration process will start, this can take up to ten minutes.
