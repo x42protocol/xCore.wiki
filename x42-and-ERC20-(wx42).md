@@ -1,4 +1,4 @@
-The x42 Protocol Core Development and the TXBIT team launched an ERC20 wrapped version of our coin on the Ethereum platform, this token is called wx42 and it can be traded on Uniswap.
+The TXBIT exchange team launched an ERC20 wrapped version of our coin on the Ethereum platform, this token is called wx42 and it can be traded on Uniswap.
 
 wx42 contract link can be found [_**here**_](https://etherscan.io/token/0xf49fcdb92c7438b54edb4f1021abe3e3b4b15c92).
 The contract hash is 0xf49fcdb92c7438b54edb4f1021abe3e3b4b15c92.
@@ -14,3 +14,4 @@ A few differences between x42 and wx42:
 - If you want to convert your x42 into wx42 or vice versa you will need to go to [txbit](https://txbit.io/Login?ReturnUrl=%2FWallets).
 
 This token of x42 is only meant to be traded on the Ethereum network.
+The main use for wx42 is to enable x42 developers to also expand to the Ethereum network and use the solidity programming language.
