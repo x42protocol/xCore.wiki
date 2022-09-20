@@ -2,7 +2,7 @@ With both [xCore](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore
 
 _**Warning: Do not install and/or run both xCore and xServer clients on the same computer.**_
 
-_**The x42 Protocol Core Development team highly advise that new xServer nodes should only be hosted on datacenters with a LINUX operation system and very stable wired network connections, do not host a server at home unless you know exactly what you are doing.**_
+_**The x42 Protocol Core Development team highly advise that new xServer nodes should only be hosted on datacenters with a LINUX operational system and very stable wired network connections, do not host a server at home unless you know exactly what you are doing.**_
 
 a. Open your xCore client. Most of the configuration is actually going to be done on xCore, so you will need to pay close attention to the process.
 
