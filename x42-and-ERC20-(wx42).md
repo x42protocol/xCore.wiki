@@ -14,4 +14,5 @@ A few differences between x42 and wx42:
 - If you want to convert your x42 into wx42 or vice versa you will need to go to [txbit](https://txbit.io/Login?ReturnUrl=%2FWallets).
 
 This token of x42 is only meant to be traded on the Ethereum network.
-The main use for wx42 is to enable x42 developers to also expand to the Ethereum network and use the solidity programming language.
+
+The main use case for wx42 is to enable x42 developers to also expand to the Ethereum network and use the solidity programming language.
