@@ -31,7 +31,9 @@ g. xServer will now return a Server ID (SID), click ‘Copy’ and paste it to a
 h. Return to your xCore machine and paste the copied information on the ‘SID’ field. Enter your public xServer static DNS (or IP which is not recommended) on the ‘Network Address’ field and enter your xCore password on the ‘Wallet Password’ field. Select the tier of xServer you want to host by clicking the tiers.
 
 The static xServer DNS is determined by the profile you create on your xCore client, for example:
-If your profile name is 'Anna' your address for the setup will be https://xserverpub-anna.xserver.network. **The xserverui address is only used by you to host and control your xServer**.
+If your profile name is 'Anna' your address for the setup will be https://xserverpub-anna.xserver.network. 
+
+**The xserverui address is only used by you to host and control your xServer**.
 
 The network protocol should also be set to 'https'.
 
