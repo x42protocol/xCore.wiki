@@ -1,18 +1,20 @@
-With both [xCore](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and [xServer](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides) installed, configured and with their respective wallets created you can move to the next step, which is the creation of a new xServer.
+With both [xCore](https://github.com/x42protocol/xCore/wiki/How-to-install-xCore) and [xServer](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides) installed on different computers/VPS, configured and with their respective wallets created you can move to the next step, which is the creation of a new xServer.
 
 _**Warning: Do not install and/or run both xCore and xServer clients on the same computer.**_
+
+_**The x42 Protocol Core Development team highly advise that new xServer nodes should only be hosted on datacenters with a LINUX operation system and very stable wired network connections, do not host a server at home unless you know exactly what you are doing.**_
 
 a. Open your xCore client. Most of the configuration is actually going to be done on xCore, so you will need to pay close attention to the process.
 
 ![setupxs1](https://user-images.githubusercontent.com/59352730/85188465-18813b00-b27d-11ea-84c6-bcc8f5313984.png)
 
-b. Unlock it and click on the gear on the top right, click on xServer. You will be prompted for your password.
+b. Unlock it and click on the cog icon on the top right, click on xServer. You will be prompted for your password.
 
 ![setupxs2](https://user-images.githubusercontent.com/59352730/85188518-8fb6cf00-b27d-11ea-9df0-f8f3207f76c8.png)
 
-c. Enter the xServer name you want, copy your ‘Key Address’ into a text file.
+c. Copy your ‘Key Address’ into a text file.
 
-d. Connect to your xServer dedicated machine and unlock the software wallet when you are prompted for your password.
+d. Connect to your xServer dedicated machine and unlock the UI Software interface using the address and certificate you were given, when you are prompted for your password enter it to unlock it.
 
 e. Click on ‘Setup xServer’.
 
@@ -26,12 +28,16 @@ g. xServer will now return a Server ID (SID), click ‘Copy’ and paste it to a
 
 ![setupxs5](https://user-images.githubusercontent.com/59352730/85188564-ff2cbe80-b27d-11ea-91d9-48cf1692fe01.png)
 
-h. Return to your xCore machine and paste the copied information on the ‘SID’ field. Enter your public xServer static IP (or DNS, they can also be used here if you want to implement a no-ip like service on your server) on the ‘Network Address’ field and enter your xCore password on the ‘Wallet Password’ field. Select the tier of xServer you want to host by clicking the tiers.
+h. Return to your xCore machine and paste the copied information on the ‘SID’ field. Enter your public xServer static DNS (or IP which is not recommended) on the ‘Network Address’ field and enter your xCore password on the ‘Wallet Password’ field. Select the tier of xServer you want to host by clicking the tiers.
+The static xServer DNS is determined by the profile you create on your xCore client, for example:
+If your profile name is 'Anna' your address for the setup will be https://xserverui-anna.xserver.network.
+The network protocol should also be set to 'https'.
 
 ![setupxs6](https://user-images.githubusercontent.com/59352730/85188591-503cb280-b27e-11ea-8644-6f343052ddd1.png)
 
 i. Click ‘Register’, the funds will be taken out of your xCore balance and moved into a cold wallet that only xServer has access to.
-The default port for the live blockchain is 4242, for the testnet you want to use port 4243 on the network port field.
+[LINUX] The default port for the live blockchain is 443.
+[WINDOWS] The default port for the live blockchain is 4242, for the testnet you want to use port 4243 on the network port field.
 
 j. The registration process will start, this can take up to ten minutes.
 
@@ -45,9 +51,9 @@ l. At the end of the process you will be prompted with this window on xCore. Cli
 
 ![setupsx9](https://user-images.githubusercontent.com/59352730/85188651-b6c1d080-b27e-11ea-831e-eaa66bdb33a8.png)
 
-m. [OPTIONAL] If your installation failed for any reason you probably entered some incorrect information on your xServer setup windows on xCore, go over the fields one by one and check what was typed there.
+m. [OPTIONAL] If your installation failed for any reason, you probably entered some incorrect information on your xServer setup windows on xCore, go over the fields one by one and check what was typed there.
 
-n. On your xServer machine you will see this box, wait one minute before unlocking the xServer and click then ‘Start xServer’.
+n. On your xServer UI interface you will see this box, wait one minute before unlocking the xServer and click then ‘Start xServer’.
 
 ![setupsx10](https://user-images.githubusercontent.com/59352730/85188661-d78a2600-b27e-11ea-98e3-037e7de1e42f.png)
 
@@ -55,4 +61,4 @@ o. Your xServer is now registered and ready to host dApps!
 
 ![setupsx11](https://user-images.githubusercontent.com/59352730/85188680-e8d33280-b27e-11ea-9643-06e1d50299a6.png)
 
-You can find our guide for DApp hosting here.
+You can find our guide for DApp hosting [here]().
