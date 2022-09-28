@@ -67,4 +67,4 @@ o. Your xServer is now registered and ready to host dApps!
 
 ![setupsx11](https://user-images.githubusercontent.com/59352730/85188680-e8d33280-b27e-11ea-9643-06e1d50299a6.png)
 
-You can find our guide for DApp hosting [here]().
+You can find our guide for DApp hosting [here](https://github.com/x42protocol/xCore/wiki/Decentralized-Application-Hosting).
